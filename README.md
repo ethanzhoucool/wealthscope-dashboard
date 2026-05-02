@@ -57,7 +57,7 @@ WealthScope is an intelligent investment portfolio dashboard that adapts to your
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/wealthscope-dashboard.git
+git clone https://github.com/ethanzhoucool/wealthscope-dashboard.git
 
 # Navigate to the project directory
 cd wealthscope-dashboard
